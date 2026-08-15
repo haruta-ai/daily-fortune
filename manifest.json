@@ -1,22 +1,21 @@
 {
-  "name": "毎朝の運勢",
-  "short_name": "毎朝の運勢",
+  "name": "毎朝の占い",
+  "short_name": "毎朝の占い",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f7f3ee",
-  "theme_color": "#f7f3ee",
+  "background_color": "#fbfaf7",
+  "theme_color": "#fbfaf7",
   "lang": "ja",
-  "description": "朝30秒で今日を少し前向きに。生年月日と血液型から端末内で毎日の運勢を表示するPWA。",
   "icons": [
     {
-      "src": "./icons-192.png",
+      "src": "./icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "./icons-512.png",
+      "src": "./icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
