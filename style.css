@@ -12,7 +12,7 @@ body{
   background:var(--bg);
   color:var(--text);
   font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;
-  font-size:18px;
+  font-size:20px;
   line-height:1.92;
 }
 button,select{font:inherit}
@@ -25,7 +25,7 @@ button,select{font:inherit}
   border-bottom:1px solid var(--line);
   backdrop-filter:blur(14px);
 }
-.topbar h1{margin:0;font-size:1.22rem}
+.topbar h1{margin:0;font-size:1.32rem}
 .settings{
   width:44px;height:44px;
   border:0;border-radius:50%;
@@ -34,8 +34,8 @@ button,select{font:inherit}
 }
 main{padding:22px 20px calc(44px + env(safe-area-inset-bottom,0px))}
 .intro{padding:14px 0 10px}
-.greeting{margin:0 0 2px;font-weight:700}
-.date{margin:0 0 28px;color:var(--muted);font-size:.95rem}
+.date{margin:0 0 6px;color:var(--muted);font-size:1rem;font-weight:650}
+.opening-copy{margin:0 0 34px;font-size:1.22rem;font-weight:750;line-height:1.6}
 .headline{margin:0 0 8px;font-size:1.18rem}
 .theme{
   margin:0 0 32px;
@@ -48,7 +48,7 @@ main{padding:22px 20px calc(44px + env(safe-area-inset-bottom,0px))}
   padding:0 0 30px;
   border-bottom:1px solid var(--line);
 }
-.fortune-block h2{margin:0 0 10px;font-size:1.22rem}
+.fortune-block h2{margin:0 0 12px;font-size:1.3rem}
 .fortune-block p{margin:0}
 .lucky-time{font-size:1.25rem;font-weight:800;color:var(--accent)}
 .final-word{border-bottom:0;padding-bottom:10px}
@@ -96,7 +96,7 @@ blockquote{
 [hidden]{display:none!important}
 
 @media(max-width:380px){
-  body{font-size:17px}
+  body{font-size:18px}
   main{padding-left:16px;padding-right:16px}
   .birth-row{grid-template-columns:1.15fr auto .8fr auto .8fr;gap:5px}
 }

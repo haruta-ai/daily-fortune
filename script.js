@@ -1,6 +1,6 @@
 (() => {
 "use strict";
-const KEY="daily_fortune_profile_v3";
+const KEY="daily_fortune_profile_v4";
 const $=id=>document.getElementById(id);
 
 const DATA={
@@ -84,7 +84,6 @@ function random(seed){return()=>{let t=seed+=0x6D2B79F5;t=Math.imul(t^(t>>>15),t
 function pick(a,r){return a[Math.floor(r()*a.length)]}
 function dateKey(d=new Date()){return `${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`}
 function jpDate(d=new Date()){return `${d.getFullYear()}年${d.getMonth()+1}月${d.getDate()}日（${["日","月","火","水","木","金","土"][d.getDay()]}）`}
-function greeting(h){return h<11?"おはようございます":h<18?"こんにちは":"こんばんは"}
 
 function buildFortune(p,d=new Date()){
   const r=random(hash(`${p.year}-${p.month}-${p.day}|${p.blood}|${dateKey(d)}`));
@@ -149,7 +148,6 @@ function render(){
   }
   const now=new Date();
   const f=buildFortune(p,now);
-  $("greeting").textContent=greeting(now.getHours());
   $("date").textContent=jpDate(now);
   $("theme").textContent=f.theme;
   $("overall").textContent=f.overall;

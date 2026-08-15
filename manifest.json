@@ -1,13 +1,13 @@
 {
-  "name": "毎朝の占い",
-  "short_name": "毎朝の占い",
+  "name": "わたしの毎日占い",
+  "short_name": "毎日占い",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#fffdf9",
   "theme_color": "#fffdf9",
   "lang": "ja",
-  "description": "毎朝、その日の占いをシンプルに読むためのPWA。",
+  "description": "今日のあなたを、少しだけ先読み。毎日読むためのシンプルな占いPWA。",
   "icons": [
     {
       "src": "./icon-192.png",

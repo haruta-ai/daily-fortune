@@ -1,4 +1,4 @@
-const CACHE="daily-fortune-v0.3.0";
+const CACHE="watashi-mainichi-uranai-v0.4.0";
 const FILES=["./","./index.html","./style.css","./script.js","./manifest.json","./icon-180.png","./icon-192.png","./icon-512.png"];
 self.addEventListener("install",e=>{
   e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)));
